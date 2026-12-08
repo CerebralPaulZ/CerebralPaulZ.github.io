@@ -1,3 +1,5 @@
 # CerebralPaulZ.github.io
 I am a mathematician and computer scientist specializing in the differential geometry of space curves and non-commutative symbolic algebra manipulation in Python.
-[Osculating $3$-Spheres and $3$-Spherical Curves (.pdf)](./S3_Osculating_3_Spheres.pdf)
+
+## Research:
+[Osculating 3-Spheres and 3-Spherical Curves (.pdf)](./S3_Osculating_3_Spheres.pdf)
