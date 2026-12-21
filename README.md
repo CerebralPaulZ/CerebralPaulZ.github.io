@@ -4,4 +4,5 @@ I am a mathematician and computer scientist specializing in the differential geo
 ## Research:
  [Osculating 3-Spheres and 3-Spherical Curves (.pdf)](./S3_Osculating_3_Spheres.pdf)  
  
- [Struik (1950) p. 25](https://archive.org/details/dli.ernet.469746){:target="_blank" rel="noopener noreferrer"}
+ [Struik (1950)](https://archive.org/details/dli.ernet.469746){:target="_blank" rel="noopener noreferrer"}
+[Struik (1961) searchable, must check out](https://archive.org/details/lecturesonclassi0000stru){:target="_blank" rel="noopener noreferrer"}
